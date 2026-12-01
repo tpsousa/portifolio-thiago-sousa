@@ -127,134 +127,104 @@ nav {
   outline: none;
 }
 
-/* TECNOLOGIES */
+/* TECNOLOGIAS */
 .tecnologies {
   max-width: 960px;
   margin: 3rem auto;
-  padding: 1.5rem 2rem;
-  background: #222;
-  border-radius: 10px;
-  box-shadow: 0 0 15px rgba(97, 218, 251, 0.3);
+  padding: 2rem;
+  background: #181818;
+  border: 1px solid rgba(97, 218, 251, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.tecnologies h2 {
   color: #81d4fa;
-  font-weight: 600;
-  font-size: 1.3rem;
+  font-size: 2rem;
   text-align: center;
-  
-  /* Animação de borda pulsante */
-  border: 3px solid #61dafb;
-  animation: pulseBorder 3s ease-in-out infinite;
+  text-shadow: 0 0 8px rgba(2, 136, 209, 0.6);
+  margin-bottom: 2rem;
 }
 
-/* Animação keyframes para o efeito pulse */
-@keyframes pulseBorder {
-  0%, 100% {
-    box-shadow: 0 0 10px #61dafb, 0 0 20px #61dafb88, 0 0 30px #61dafb55;
-    border-color: #61dafb;
-  }
-  50% {
-    box-shadow: 0 0 25px #21a1f1, 0 0 40px #21a1f188, 0 0 60px #21a1f144;
-    border-color: #21a1f1;
-  }
+.tech-grupos {
+  display: grid;
+  gap: 1.8rem;
 }
 
-/* Container das logos com flexbox */
-.tech-logos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 25px;
-  justify-content: center;
-  align-items: center;
-  margin-top: 1rem;
-}
-
-/* Logos com tamanho fixo igual */
-.tech-logos img {
-  width: 80px;
-  height: 80px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 2px #61dafbaa);
-  transition: transform 0.3s ease, filter 0.3s ease;
-  cursor: pointer;
-  border-radius: 12px;
-  background-color: #121212;
-  padding: 8px;
-}
-
-/* Hover suave nas logos */
-.tech-logos img:hover,
-.tech-logos img:focus {
-  transform: scale(1.15);
-  filter: drop-shadow(0 0 6px #21a1f1cc);
-  outline: none;
-}
-
-/* EXPERIENCIAS */  
-.experiencias {
-  max-width: 960px;
-  margin: 3rem auto;
-  padding: 1.5rem 2rem;
-  background: #1f1f1f;
-  border-radius: 12px;
-  box-shadow: inset 0 0 15px #0d47a1;
-}
-
-.experiencia{
-  font-size: 20px;
-}
-.experiencias .experiencia p{
-  font-size: 20px;
-}
-.listagem {
-  list-style: none;
-  display: flex ;
-  /* .h1-experiencias: repeat(auto-fit, minmax(280px, 1fr)); */
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-.listagem .experiencia {
-  background: #2c2c2c;
-  padding: 1rem 1.3rem;
-  border-radius: 8px;
-  box-shadow: 0 0 8px #0d47a1aa;
-  transition: transform 0.25s ease;
-  cursor: default;
-}
-
-.listagem .experiencia:hover,
-.listagem .experiencia:focus {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px #0d47a1cc;
-}
-
-.listagem p {
+.tech-grupo h3 {
   color: #b0bec5;
-  font-size: 0.95rem;
-  margin-top: 0.4rem;
-  line-height: 1.4;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed rgba(97, 218, 251, 0.3);
 }
 
-/* caixinhas das ferramentas e tecnologias que foram utilizadas :*/
-
-.tech-stack {
-  margin-top: 1rem;
+.tech-logos {
+  list-style: none;
   display: flex;
   flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+}
+
+.tech-logos li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   gap: 0.5rem;
+  width: 96px;
+  padding: 0.9rem 0.5rem 0.7rem;
+  background: #121212;
+  border: 1px solid rgba(97, 218, 251, 0.2);
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.tech-stack span {
-   background-color: #0d47a1; 
-  /*background-color: #12121212; */
-  color: #ffffff;
-  padding: 0.3rem 0.8rem;
-  border-radius: 999px;
+.tech-logos li:hover {
+  transform: translateY(-5px);
+  border-color: #61dafb;
+  box-shadow: 0 6px 18px rgba(97, 218, 251, 0.25);
+}
+
+.tech-logos img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  filter: none;
+}
+
+/* Logos escuros ficam brancos */
+.tech-logos img.claro {
+  filter: brightness(0) invert(1);
+}
+
+.tech-logos span {
+  color: #cfd8dc;
   font-size: 0.8rem;
-  font-weight: 500;
-  box-shadow: 0 2px 6px rgba(13, 71, 161, 0.4);
-  white-space: nowrap;
+  font-weight: 600;
+  text-align: center;
 }
 
+@media (max-width: 720px) {
+  .tecnologies {
+    padding: 1.4rem 1rem;
+  }
+
+  .tech-logos {
+    gap: 0.7rem;
+    justify-content: center;
+  }
+
+  .tech-logos li {
+    width: 84px;
+  }
+}
 
 /* PROJECTS */
 .projects {
