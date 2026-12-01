@@ -103,29 +103,6 @@ nav {
   line-height: 1.5;
 }
 
-/* Links sociais */
-.link {
-  display: flex;
-  gap: 2rem;
-}
-
-.link a {
-  font-size: 1rem;
-  padding: 0.5rem 1.2rem;
-  border: 1.8px solid #61dafb;
-  border-radius: 25px;
-  color: #61dafb;
-  transition: all 0.3s ease;
-  user-select: none;
-  font-weight: 600;
-}
-
-.link a:hover,
-.link a:focus {
-  background-color: #61dafb;
-  color: #121212;
-  outline: none;
-}
 
 /* TECNOLOGIAS */
 .tecnologies {
@@ -652,15 +629,31 @@ nav {
 }
 
 .info-perfil > .cargo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1rem;
+  margin-bottom: 1.4rem;
   font-size: 1.2rem;
+  letter-spacing: 0.3px;
+}
+
+.cargo-titulo {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.cargo-stack {
+  color: #81d4fa;
   font-weight: 500;
-  letter-spacing: 0.5px;
-  color: #b0bec5;
-  margin-bottom: 1.2rem;
 }
 
 @media (max-width: 720px) {
   .info-perfil > .cargo {
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
     font-size: 1rem;
   }
 }
@@ -748,6 +741,21 @@ nav {
 
 .link a:hover,
 .link a:focus {
+  background-color: #61dafb;
+  color: #121212;
+  outline: none;
+}
+
+.link a.btn-curriculo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.link a.btn-curriculo:hover,
+.link a.btn-curriculo:focus {
   background-color: #61dafb;
   color: #121212;
   outline: none;
