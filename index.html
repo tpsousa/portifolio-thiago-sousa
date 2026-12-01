@@ -312,121 +312,151 @@
   </div>
 </section>
 <h1 class="h1-experiencias" id="h1-public">Publicações</h1>
-
-
-
-
 <section id="publicacoes" class="publicacoes-section">
   <h2 class="h1-publicacoes">Publicações e materiais</h2>
   <p class="pub-subtitulo">Projetos reconhecidos, material de estudo e aprendizados do dia a dia.</p>
 
-  <!-- DESTAQUE: HANDBOOK -->
-  <article class="pub-destaque">
-    <div class="pub-destaque-texto">
-      <span class="pub-selo">Handbook · Destaque</span>
-      <h3>Cloud Engineering — Technical Handbook</h3>
-      <p>
-        Material de estudo e referência técnica sobre fundamentos, infraestrutura e mentalidade de sustentação.
-        Conecta a teoria de cloud às situações da prática de engenharia, com laboratórios,
-        scripts em Bash e Python e perguntas de entrevista.
-      </p>
-      <ul class="pub-topicos">
-        <li>Linux</li><li>Redes e DNS</li><li>AWS</li><li>VPC</li><li>Docker</li>
-        <li>Kubernetes</li><li>Terraform</li><li>Bash</li><li>Python</li><li>Observabilidade</li>
-      </ul>
-      <div class="pub-acoes">
-        <a class="pub-btn pub-btn-primario" href="https://tpsousa.github.io/cloud-handbook/" target="_blank" rel="noopener noreferrer">Acessar handbook</a>
-        <a class="pub-btn" href="https://tpsousa.github.io/cloud-handbook/assets/cloud-engineering-handbook.pdf" target="_blank" rel="noopener noreferrer">Baixar PDF</a>
+  <ol class="timeline">
+
+    <!-- POST FIXADO: HANDBOOK -->
+    <li>
+      <div class="tl-data">
+        <span class="tl-fixado-selo">📌 Fixado</span>
+        <span class="tl-tipo">Handbook</span>
       </div>
-    </div>
-    <ul class="pub-numeros">
-      <li><strong>19</strong><span>capítulos</span></li>
-      <li><strong>66</strong><span>páginas no PDF</span></li>
-      <li><strong>2</strong><span>formatos: site e PDF</span></li>
-    </ul>
-  </article>
+      <span class="tl-ponto" aria-hidden="true"></span>
+      <article class="tl-post tl-destaque">
+        <header class="tl-autor">
+          <span class="tl-avatar" aria-hidden="true">TS</span>
+          <div>
+            <strong>Thiago Sousa</strong>
+            <span>Software Engineer · Back-end</span>
+          </div>
+        </header>
+        <h3 class="tl-titulo">Cloud Engineering — Technical Handbook</h3>
+        <p>
+          Material de estudo e referência técnica sobre fundamentos, infraestrutura e mentalidade de sustentação,
+          que conecta a teoria de cloud às situações da prática de engenharia.
+        </p>
+        <p>
+          Quando um conceito vai além do que estudei e pratiquei, ele aparece em caixas de
+          <strong>Contexto Complementar</strong>, para deixar clara essa diferença.
+        </p>
+        <ul class="tl-numeros">
+          <li><strong>19</strong> capítulos</li>
+          <li><strong>66</strong> páginas no PDF</li>
+          <li><strong>Site + PDF</strong></li>
+        </ul>
+        <div class="tl-tags">
+          <span>Linux</span><span>Redes e DNS</span><span>AWS</span><span>VPC</span><span>Docker</span>
+          <span>Kubernetes</span><span>Terraform</span><span>Bash</span><span>Python</span><span>Observabilidade</span>
+        </div>
+        <div class="tl-acoes">
+          <a class="tl-btn tl-btn-primario" href="https://tpsousa.github.io/cloud-handbook/" target="_blank" rel="noopener noreferrer">Acessar handbook</a>
+          <a class="tl-btn" href="https://tpsousa.github.io/cloud-handbook/assets/cloud-engineering-handbook.pdf" target="_blank" rel="noopener noreferrer">Baixar PDF</a>
+        </div>
+      </article>
+    </li>
 
-  <!-- DEMAIS PUBLICAÇÕES -->
-  <div class="pub-grid">
-
-    <article class="pub-card">
-      <div class="pub-meta">
-        <span class="pub-tipo">Reconhecimento</span>
-        <span class="pub-data">Novembro de 2026</span>
+    <!-- CODEMENTOR AI -->
+    <li>
+      <div class="tl-data">
+        <span>Novembro de 2026</span>
+        <span class="tl-tipo">Reconhecimento</span>
       </div>
-      <h3 class="pub-titulo">CodeMentor AI foi selecionado para o XERJ Corpus Hub</h3>
-      <p class="pub-descricao">
-        Meu projeto em Java, Spring Boot e Spring AI foi selecionado para o XERJ Corpus Hub, um corpus de referência
-        de código para agentes de IA. É uma API que faz code review, gera testes JUnit 5 e explica código em três níveis,
-        com provedor de IA intercambiável (Groq ou Ollama).
-      </p>
-      <div class="pub-tags"><span>Java</span><span>Spring Boot</span><span>Spring AI</span><span>IA</span></div>
-      <a class="pub-link" href="https://hub.xerj.org/corpus/tpsousa--codementoria" target="_blank" rel="noopener noreferrer">Ver no XERJ Corpus Hub →</a>
-    </article>
+      <span class="tl-ponto" aria-hidden="true"></span>
+      <article class="tl-post">
+        <header class="tl-autor">
+          <span class="tl-avatar" aria-hidden="true">TS</span>
+          <div>
+            <strong>Thiago Sousa</strong>
+            <span>Software Engineer · Back-end</span>
+          </div>
+        </header>
+        <h3 class="tl-titulo">CodeMentor AI foi selecionado para o XERJ Corpus Hub</h3>
+        <p>
+          Tenho uma novidade para compartilhar: o CodeMentor AI, projeto que desenvolvi em Java com Spring Boot
+          e Spring AI, foi selecionado para o XERJ Corpus Hub, um corpus de referência de código para agentes de IA.
+        </p>
+        <p>
+          O projeto é uma API REST que recebe um trecho de código e devolve uma análise feita por IA: code review com nota,
+          geração de testes unitários com JUnit 5 e explicações em três níveis, inclusive em streaming.
+          O provedor de IA é intercambiável por configuração, com Groq na nuvem ou modelos locais via Ollama.
+        </p>
+        <p>Foi muito gratificante ver um projeto que construí estudando ser reconhecido. Seguimos aprendendo e construindo. 🚀</p>
+        <div class="tl-tags"><span>Java</span><span>Spring Boot</span><span>Spring AI</span><span>IA</span></div>
+        <div class="tl-acoes">
+          <a class="tl-link" href="https://hub.xerj.org/corpus/tpsousa--codementoria" target="_blank" rel="noopener noreferrer">Ver no XERJ Corpus Hub →</a>
+        </div>
+      </article>
+    </li>
 
-    <article class="pub-card">
-      <div class="pub-meta">
-        <span class="pub-tipo">LinkedIn</span>
-        <span class="pub-data">12 de outubro de 2026</span>
+    <!-- MANCHAS / KERNEL -->
+    <li>
+      <div class="tl-data">
+        <span>12 de outubro de 2026</span>
+        <span class="tl-tipo">LinkedIn</span>
       </div>
-      <h3 class="pub-titulo">Manchas na tela do notebook? O problema era o kernel</h3>
-      <p class="pub-descricao">
-        Ao entrar no Ubuntu, a tela estava cheia de manchas e a primeira suspeita foi hardware. Investigando pelo terminal,
-        descobri que o sistema rodava num kernel diferente daquele para o qual o módulo da NVIDIA tinha sido instalado.
-        Iniciar pelo kernel correto resolveu.
-      </p>
-      <div class="pub-tags"><span>Linux</span><span>Ubuntu</span><span>NVIDIA</span></div>
-      <a class="pub-link" href="https://lnkd.in/p/esPvjV_y" target="_blank" rel="noopener noreferrer">Ver no LinkedIn →</a>
-    </article>
+      <span class="tl-ponto" aria-hidden="true"></span>
+      <article class="tl-post">
+        <header class="tl-autor">
+          <span class="tl-avatar" aria-hidden="true">TS</span>
+          <div>
+            <strong>Thiago Sousa</strong>
+            <span>Software Engineer · Back-end</span>
+          </div>
+        </header>
+        <h3 class="tl-titulo">Manchas na tela do notebook? O problema era o kernel</h3>
+        <p>
+          Entrei no Ubuntu e a tela estava cheia de manchas. A primeira suspeita foi hardware, mas as manchas continuavam
+          mesmo trocando de janela e de wallpaper, então decidi investigar pelo terminal.
+        </p>
+        <p>
+          Descobri que o Ubuntu estava rodando num kernel diferente daquele para o qual o módulo da NVIDIA tinha sido instalado.
+          O <code>nvidia-smi</code> não funcionava e o <code>modprobe</code> confirmou que o módulo não existia para o kernel em uso.
+          Iniciar pelo kernel correto resolveu, e a RTX 3050 voltou a ser reconhecida.
+        </p>
+        <p>Antes de trocar uma peça ou reinstalar o sistema, vale abrir o terminal e investigar um pouco.</p>
+        <div class="tl-tags"><span>Linux</span><span>Ubuntu</span><span>NVIDIA</span></div>
+        <div class="tl-acoes">
+          <a class="tl-link" href="COPIE_O_LINK_DO_CARD_ATUAL" target="_blank" rel="noopener noreferrer">Ver no LinkedIn →</a>
+        </div>
+      </article>
+    </li>
 
-    <article class="pub-card">
-      <div class="pub-meta">
-        <span class="pub-tipo">LinkedIn</span>
-        <span class="pub-data">28 de julho de 2026</span>
+    <!-- FLASK / DOCKER -->
+    <li>
+      <div class="tl-data">
+        <span>28 de julho de 2026</span>
+        <span class="tl-tipo">LinkedIn</span>
       </div>
-      <h3 class="pub-titulo">O bug não estava no código: Flask, Docker e o ambiente</h3>
-      <p class="pub-descricao">
-        Num projeto com Flask, uma API principal e um mock em containers Docker separados não conseguiam se comunicar.
-        Depois de horas revisando código, portas e rede, o indício apontou para um comportamento do Ubuntu.
-        A lição: às vezes o bug está no ambiente onde a aplicação roda.
-      </p>
-      <div class="pub-tags"><span>Python</span><span>Flask</span><span>Docker</span><span>Ubuntu</span></div>
-      <a class="pub-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7488056277013774336/" target="_blank" rel="noopener noreferrer">Ver no LinkedIn →</a>
-    </article>
+      <span class="tl-ponto" aria-hidden="true"></span>
+      <article class="tl-post">
+        <header class="tl-autor">
+          <span class="tl-avatar" aria-hidden="true">TS</span>
+          <div>
+            <strong>Thiago Sousa</strong>
+            <span>Software Engineer · Back-end</span>
+          </div>
+        </header>
+        <h3 class="tl-titulo">O bug não estava no código: Flask, Docker e o ambiente</h3>
+        <p>
+          Em um projeto com Python e Flask, com uma API principal e uma API mock em containers Docker separados,
+          as requisições HTTP entre os dois serviços simplesmente não funcionavam. Depois de horas revisando código,
+          portas e rede dos containers, o indício apontou para um comportamento do Ubuntu que impedia a comunicação.
+        </p>
+        <p>
+          Com o prazo apertado, finalizei o projeto no Windows. A lição: às vezes o bug está no ambiente onde a aplicação roda,
+          e não no código.
+        </p>
+        <div class="tl-tags"><span>Python</span><span>Flask</span><span>Docker</span><span>Ubuntu</span></div>
+        <div class="tl-acoes">
+          <a class="tl-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7488056277013774336/" target="_blank" rel="noopener noreferrer">Ver no LinkedIn →</a>
+        </div>
+      </article>
+    </li>
 
-  </div>
-</section>
-
-
-   <section class="contatos">
-  <a href="https://github.com/tpsousa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-    <!-- SVG GitHub -->
-    <svg width="40" height="40" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.757-1.333-1.757-1.086-.743.084-.728.084-.728 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.304 3.495.997.108-.775.42-1.305.763-1.605-2.665-.3-5.466-1.333-5.466-5.93 0-1.31.47-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.301 1.23a11.49 11.49 0 013.003-.403c1.018.005 2.042.138 3.003.403 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.803 5.625-5.475 5.92.43.37.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.218.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-    </svg>
-  </a>
-  <a href="https://linkedin.com/in/thiago-sousa-2227a12b8" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-    <!-- SVG LinkedIn -->
-    <svg width="40" height="40" fill="currentColor" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-      <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1c-29.77 0-53.8-24.07-53.8-53.79C0 24.07 24.03 0 53.79 0s53.8 24.07 53.8 53.79c0 29.72-24.03 53.79-53.8 53.79zm394.17 339.9h-92.68V302.4c0-34.7-12.45-58.3-43.6-58.3-23.77 0-37.94 16-44.22 31.4-2.28 5.6-2.85 13.4-2.85 21.3V448h-92.68s1.25-267 0-294.7h92.68v41.8c-.18.3-.43.7-.61 1h.61v-1c12.3-18.9 34.22-45.8 83.22-45.8 60.7 0 106.3 39.6 106.3 124.7z"/>
-    </svg>
-  </a>
-  <a href="mailto:thpdev098@gmail.com" aria-label="Email">
-    <!-- SVG Email -->
-    <svg width="40" height="40" fill="currentColor" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-      <path d="M502.3 190.8L327.4 338.4c-15.3 13-39.1 13-54.4 0L9.7 190.8C3.8 186.4 0 179.7 0 172.2V96c0-26.5 21.5-48 48-48h416c26.5 0 48 21.5 48 48v76.2c0 7.5-3.8 14.2-9.7 18.6zM512 213.3v178.7c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V213.3l168.1 143.3c37.6 32.1 90.9 32.1 128.5 0L512 213.3z"/>
-    </svg>
-  </a>
-</section>
-
-<section class="contato">
-  <h2>Entre em Contato</h2>
-  <form class="contato-form" action="https://formspree.io/f/xqaljqvn" method="POST">
-    <input type="text" name="nome" placeholder="Seu nome" required>
-    <input type="email" name="email" placeholder="Seu email" required>
-    <textarea name="mensagem" placeholder="Digite sua mensagem..." required></textarea>
-    <button type="submit">Enviar</button>
-  </form>
+  </ol>
 </section>
 
 
