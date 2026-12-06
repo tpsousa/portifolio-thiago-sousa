@@ -428,6 +428,46 @@
       </article>
     </li>
 
+    <li>
+  <div class="tl-data">
+    <span>Dezembro de 2026</span>
+    <span class="tl-tipo">Projeto</span>
+  </div>
+  <span class="tl-ponto" aria-hidden="true"></span>
+  <article class="tl-post">
+    <header class="tl-autor">
+      <span class="tl-avatar" aria-hidden="true">TS</span>
+      <div>
+        <strong>Thiago Sousa</strong>
+        <span>Software Engineer · Back-end</span>
+      </div>
+    </header>
+    <h3 class="tl-titulo">Como avaliar uma IA que lê documentos sem testar "no olho"</h3>
+    <p>
+      Fui convidado para avaliar as respostas do XERJ Reader-1, uma IA que responde perguntas sobre documentos,
+      e relatar o que funcionou e o que não funcionou. Em vez de abrir o playground e perguntar aleatoriamente,
+      resolvi aplicar o método de benchmark usado para avaliar IAs.
+    </p>
+    <p>
+      Montei 140 perguntas em português sobre 11 tipos de documento, como nota fiscal, boleto, holerite, extrato,
+      edital e contrato. As respostas esperadas são calculadas em código, e uma parte das perguntas não tem resposta
+      no texto, para ver se a IA sabe dizer "não está no documento" em vez de inventar.
+    </p>
+    <p>
+      Cada resposta é classificada como correta, errada, perdida, recusa correta ou alucinação. O relatório mostra
+      cobertura e precisão por barra de confiança, e repeti as mesmas rodadas para medir se a IA responde igual
+      quando recebe a mesma pergunta. Pelo caminho, criei uma ferramenta para anonimizar documentos reais e achei
+      um problema de integração: o User-Agent padrão do Python era bloqueado pelo Cloudflare.
+    </p>
+    <p>A lição: testar IA com método dá resultados que dá para comparar, repetir e defender. O projeto segue em andamento.</p>
+    <div class="tl-tags"><span>Python</span><span>Benchmark</span><span>Avaliação de LLMs</span><span>Testes</span><span>IA</span></div>
+    <div class="tl-acoes">
+      <a class="tl-link" href="https://github.com/tpsousa/xerj_benchmark" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a>
+    </div>
+  </article>
+</li>
+
+
     <!-- MANCHAS / KERNEL -->
     <li>
       <div class="tl-data">
