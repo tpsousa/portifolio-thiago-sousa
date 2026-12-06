@@ -141,6 +141,19 @@
 </li>
 
 <li class="projeto">
+  <img src="imagens/xerj_benchmark.jpeg" alt="Imagem do projeto XERJ Benchmark" class="img-projects">
+  <div class="projeto-info">
+    <strong>XERJ Benchmark — Avaliação Sistemática de uma IA de Leitura de Documentos</strong>
+    <p>Fui convidado para avaliar as respostas do XERJ Reader-1, uma IA que responde perguntas sobre documentos, e relatar o que funcionou e o que não funcionou. Em vez de testar "no olho", apliquei o método de benchmark usado para avaliar IAs: perguntas com respostas conhecidas, inclusive perguntas cuja resposta não está no texto, e comparação do desempenho em diferentes barras de confiança. Projeto em desenvolvimento.</p>
+    <p>Montei <strong>140 perguntas em português</strong> sobre 11 tipos de documento (nota fiscal, boleto, holerite, extrato, edital, contrato, entre outros), com respostas esperadas <strong>calculadas em código</strong>. Cada resposta da IA é classificada como correta, conteúdo certo sem tipo, errada, perdida, recusa correta ou <strong>alucinação</strong>, e o relatório mostra cobertura e precisão por barra de <strong>min_confidence</strong>. Repeti as mesmas rodadas para medir a <strong>estabilidade</strong> das respostas, criei uma ferramenta para <strong>anonimizar</strong> documentos reais e, ao testar a API real, identifiquei um bloqueio de integração (403 do Cloudflare com o User-Agent padrão do Python).</p>
+    <div class="projeto-tags">
+      <span>Python</span><span>Benchmark</span><span>Avaliação de LLMs</span><span>REST API</span><span>Testes</span><span>Anonimização de dados</span>
+    </div>
+    <a href="https://github.com/tpsousa/xerj_benchmark" target="_blank" rel="noopener noreferrer">link para o projeto</a>
+  </div>
+</li>
+
+<li class="projeto">
   <img src="imagens/dscatalog.jpeg" alt="Imagem do projeto DSCatalog" class="img-projects">
   <div class="projeto-info">
     <strong>DSCatalog — API REST de Catálogo de Produtos</strong>
