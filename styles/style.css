@@ -792,7 +792,7 @@ nav {
   }
 }
 
-/* EXPERIÊNCIA */
+/* ===== EXPERIÊNCIA (LINHA DO TEMPO) ===== */
 .experiencia-section {
   max-width: 960px;
   margin: 3rem auto;
@@ -812,13 +812,36 @@ nav {
   margin: 0.5rem 0 2.5rem;
 }
 
+/* Container da Timeline */
 .exp-lista {
+  position: relative;
   list-style: none;
   display: grid;
-  gap: 1.5rem;
+  gap: 1.8rem;
+  padding-left: 2.25rem;
+  margin: 0;
 }
 
+/* Trilho vertical da linha do tempo */
+.exp-lista::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #61dafb 0%,
+    rgba(2, 136, 209, 0.65) 65%,
+    rgba(2, 136, 209, 0.15) 100%
+  );
+  border-radius: 2px;
+}
+
+/* Card de cada etapa */
 .exp-item {
+  position: relative;
   padding: 1.6rem;
   background: #1c1c1c;
   border: 1px solid rgba(2, 136, 209, 0.45);
@@ -828,10 +851,43 @@ nav {
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
+/* Nó (bolinha) na linha do tempo */
+.exp-item::before {
+  content: "";
+  position: absolute;
+  left: -2.25rem;
+  top: 1.75rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #121212;
+  border: 3px solid #0288d1;
+  box-shadow: 0 0 0 4px #121212;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  z-index: 1;
+}
+
+/* Conector horizontal ligando o nó ao card */
+.exp-item::after {
+  content: "";
+  position: absolute;
+  left: -1.15rem;
+  top: 2.12rem;
+  width: 1.15rem;
+  height: 1px;
+  background: rgba(97, 218, 251, 0.35);
+}
+
 .exp-item:hover {
-  transform: translateY(-4px);
+  transform: translateX(4px);
   border-color: #64b5f6;
   box-shadow: 0 8px 28px rgba(2, 136, 209, 0.3);
+}
+
+.exp-item:hover::before {
+  border-color: #61dafb;
+  transform: scale(1.15);
+  box-shadow: 0 0 0 4px #121212, 0 0 12px rgba(97, 218, 251, 0.8);
 }
 
 /* Experiências atuais ganham destaque */
@@ -841,14 +897,20 @@ nav {
   box-shadow: 0 0 25px rgba(2, 136, 209, 0.22);
 }
 
+.exp-atual::before {
+  background: #61dafb;
+  border-color: #81d4fa;
+  box-shadow: 0 0 0 4px #121212, 0 0 14px rgba(97, 218, 251, 0.95);
+}
+
 .exp-topo {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 1rem;
   flex-wrap: wrap;
-  margin-bottom: 1.2rem;
-  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.9rem;
   border-bottom: 1px dashed rgba(97, 218, 251, 0.3);
 }
 
@@ -893,19 +955,28 @@ nav {
   text-transform: uppercase;
 }
 
+/* Resumo descritivo da experiência */
+.exp-descricao {
+  color: #e0e0e0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
 /* Tópicos */
 .exp-topicos {
   list-style: none;
   display: grid;
-  gap: 0.7rem;
+  gap: 0.65rem;
   margin-bottom: 1.2rem;
+  padding-left: 0;
 }
 
 .exp-topicos li {
   position: relative;
   padding-left: 1.3rem;
   color: #b0bec5;
-  font-size: 0.97rem;
+  font-size: 0.95rem;
   line-height: 1.65;
 }
 
@@ -943,9 +1014,35 @@ nav {
   white-space: nowrap;
 }
 
+/* Mobile */
 @media (max-width: 720px) {
+  .experiencia-section {
+    padding: 0 1rem;
+  }
+
+  .exp-lista {
+    padding-left: 1.6rem;
+    gap: 1.4rem;
+  }
+
+  .exp-lista::before {
+    left: 6px;
+  }
+
   .exp-item {
     padding: 1.2rem;
+  }
+
+  .exp-item::before {
+    left: -1.6rem;
+    top: 1.35rem;
+    width: 11px;
+    height: 11px;
+    border-width: 2.5px;
+  }
+
+  .exp-item::after {
+    display: none;
   }
 
   .exp-topo {
@@ -955,6 +1052,88 @@ nav {
 
   .exp-cargo {
     font-size: 1.15rem;
+  }
+}
+
+/* Desktop grande (mantenha dentro do seu @media existente) */
+@media (min-width: 1024px) {
+  .experiencia-section {
+    max-width: 1200px;
+  }
+
+  .h1-experiencia {
+    font-size: 2.4rem;
+  }
+
+  .exp-subtitulo {
+    font-size: 1.15rem;
+    margin-bottom: 3rem;
+  }
+
+  .exp-lista {
+    gap: 2.2rem;
+    padding-left: 2.8rem;
+  }
+
+  .exp-lista::before {
+    left: 10px;
+  }
+
+  .exp-item {
+    padding: 2.2rem;
+  }
+
+  .exp-item::before {
+    left: -2.8rem;
+    top: 2.35rem;
+    width: 16px;
+    height: 16px;
+  }
+
+  .exp-item::after {
+    left: -1.65rem;
+    top: 2.8rem;
+    width: 1.65rem;
+  }
+
+  .exp-cargo {
+    font-size: 1.6rem;
+  }
+
+  .exp-empresa {
+    font-size: 1.15rem;
+  }
+
+  .exp-periodo {
+    font-size: 0.95rem;
+    padding: 0.4rem 1.1rem;
+  }
+
+  .exp-selo {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.9rem;
+  }
+
+  .exp-descricao {
+    font-size: 1.12rem;
+  }
+
+  .exp-topicos {
+    gap: 0.9rem;
+  }
+
+  .exp-topicos li {
+    font-size: 1.08rem;
+    line-height: 1.7;
+  }
+
+  .exp-tags {
+    gap: 0.55rem;
+  }
+
+  .exp-tags span {
+    padding: 0.4rem 1rem;
+    font-size: 0.95rem;
   }
 }
 
