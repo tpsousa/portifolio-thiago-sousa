@@ -792,6 +792,171 @@ nav {
   }
 }
 
+/* EXPERIÊNCIA */
+.experiencia-section {
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.h1-experiencia {
+  color: #81d4fa;
+  font-size: 2rem;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(2, 136, 209, 0.6);
+}
+
+.exp-subtitulo {
+  text-align: center;
+  color: #b0bec5;
+  margin: 0.5rem 0 2.5rem;
+}
+
+.exp-lista {
+  list-style: none;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.exp-item {
+  padding: 1.6rem;
+  background: #1c1c1c;
+  border: 1px solid rgba(2, 136, 209, 0.45);
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  text-align: left;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exp-item:hover {
+  transform: translateY(-4px);
+  border-color: #64b5f6;
+  box-shadow: 0 8px 28px rgba(2, 136, 209, 0.3);
+}
+
+/* Experiências atuais ganham destaque */
+.exp-atual {
+  border-color: rgba(97, 218, 251, 0.6);
+  background: linear-gradient(135deg, #1c1c1c, #151a1f);
+  box-shadow: 0 0 25px rgba(2, 136, 209, 0.22);
+}
+
+.exp-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed rgba(97, 218, 251, 0.3);
+}
+
+.exp-cargo {
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.exp-empresa {
+  margin-top: 0.25rem;
+  color: #81d4fa;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.exp-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.exp-periodo {
+  padding: 0.3rem 0.9rem;
+  border: 1px solid rgba(97, 218, 251, 0.5);
+  border-radius: 999px;
+  color: #81d4fa;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.exp-selo {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: #61dafb;
+  color: #121212;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+/* Tópicos */
+.exp-topicos {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 1.2rem;
+}
+
+.exp-topicos li {
+  position: relative;
+  padding-left: 1.3rem;
+  color: #b0bec5;
+  font-size: 0.97rem;
+  line-height: 1.65;
+}
+
+.exp-topicos li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #61dafb;
+  box-shadow: 0 0 6px rgba(97, 218, 251, 0.7);
+}
+
+.exp-topicos strong {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+/* Tecnologias */
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.exp-tags span {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid rgba(97, 218, 251, 0.5);
+  border-radius: 999px;
+  color: #81d4fa;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .exp-item {
+    padding: 1.2rem;
+  }
+
+  .exp-topo {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .exp-cargo {
+    font-size: 1.15rem;
+  }
+}
 
 btn-curriculo {
   display: inline-flex;

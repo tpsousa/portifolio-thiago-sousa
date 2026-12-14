@@ -335,6 +335,64 @@
     font-size: 1.1rem;
   }
 
+    /* ===== EXPERIÊNCIA ===== */
+  .experiencia-section {
+    max-width: 1200px;
+  }
+
+  .h1-experiencia {
+    font-size: 2.4rem;
+  }
+
+  .exp-subtitulo {
+    font-size: 1.15rem;
+    margin-bottom: 3rem;
+  }
+
+  .exp-lista {
+    gap: 2rem;
+  }
+
+  .exp-item {
+    padding: 2.2rem;
+  }
+
+  .exp-cargo {
+    font-size: 1.6rem;
+  }
+
+  .exp-empresa {
+    font-size: 1.15rem;
+  }
+
+  .exp-periodo {
+    font-size: 0.95rem;
+    padding: 0.4rem 1.1rem;
+  }
+
+  .exp-selo {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.9rem;
+  }
+
+  .exp-topicos {
+    gap: 0.9rem;
+  }
+
+  .exp-topicos li {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  .exp-tags {
+    gap: 0.55rem;
+  }
+
+  .exp-tags span {
+    padding: 0.4rem 1rem;
+    font-size: 0.95rem;
+  }
+
 }
 
 /* Telas ainda maiores (monitores full HD+) — mais um empurrão */
